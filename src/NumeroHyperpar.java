@@ -19,9 +19,13 @@ public class NumeroHyperpar {
             numStr= teclado.nextLine();
             num=Integer.valueOf(numStr);
         }
-
-
     }
+
+    /**
+     * Verifica si un numero es hyperpar
+     * @param numStr
+     * @return
+     */
     public static boolean verificarHyperpar(String numStr){
         boolean hyperpar=true;
         int i = 0;
