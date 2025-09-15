@@ -2,17 +2,16 @@ import java.util.Scanner;
 
 public class NumeroHyperpar {
     public static void main(String[] args) {
-        int entrada;
+
         Scanner teclado = new Scanner(System.in);
 
         System.out.println("Introduce el numero: ");
         String numStr=teclado.nextLine();
         int num = Integer.valueOf(numStr);
-        entrada = teclado.nextInt();
 
         while(num>=0){
             boolean hiperpar = verificarHyperpar(numStr);
-            if(hiperpar == true){
+            if(hiperpar){
                 System.out.println("SI");
             }else{
                 System.out.println("NO");
